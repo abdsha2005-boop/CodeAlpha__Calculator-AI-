@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="device">
+    <div class="brand">
+      <span>CALC//01</span>
+      <span class="mem-badge" id="memBadge">M</span>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">🌙</button>
+    </div>
+
+    <div class="screen">
+      <div class="history" id="history">&nbsp;</div>
+      <div class="result" id="result">0</div>
+    </div>
+
+    <div class="ai-panel" id="aiPanel">
+      <div class="ai-header">
+        <span class="ai-dot"></span>
+        <span>AI Explains</span>
+      </div>
+      <div class="ai-body" id="aiBody">Do a calculation and I'll walk you through it, step by step.</div>
+    </div>
+
+    <div class="keys">
+      <button class="mem" data-action="mc">MC</button>
+      <button class="mem" data-action="mr">MR</button>
+      <button class="mem" data-action="mplus">M+</button>
+      <button class="mem" data-action="mminus">M−</button>
+
+      <button class="sci" data-action="sqrt">√</button>
+      <button class="sci" data-action="square">x²</button>
+      <button class="sci" data-action="inverse">1/x</button>
+      <button class="func" data-action="negate">±</button>
+
+      <button class="func" data-action="clear">AC</button>
+      <button class="func" data-action="backspace">⌫</button>
+      <button class="func" data-action="percent">%</button>
+      <button class="op" data-op="÷">÷</button>
+
+      <button data-num="7">7</button>
+      <button data-num="8">8</button>
+      <button data-num="9">9</button>
+      <button class="op" data-op="×">×</button>
+
+      <button data-num="4">4</button>
+      <button data-num="5">5</button>
+      <button data-num="6">6</button>
+      <button class="op" data-op="−">−</button>
+
+      <button data-num="1">1</button>
+      <button data-num="2">2</button>
+      <button data-num="3">3</button>
+      <button class="op" data-op="+">+</button>
+
+      <button class="zero" data-num="0">0</button>
+      <button data-num=".">.</button>
+      <button class="equals" data-action="equals">=</button>
+    </div>
+
+    <div class="history-panel">
+      <div class="history-header">
+        <span>History</span>
+        <button class="history-clear" id="clearHistory">clear</button>
+      </div>
+      <ul class="history-log" id="historyLog">
+        <li class="history-empty">No calculations yet.</li>
+      </ul>
+    </div>
+  </div> 
+
+<script src="script.js"></script>
+</body>
+</html>
